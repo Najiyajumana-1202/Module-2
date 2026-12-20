@@ -29,12 +29,10 @@ else:
     print(num, "is not a palindrome.")
 ```
 ## Output
-```
-Enter a number: 121
-121 is a palindrome.
-Enter a number: 123
-123 is not a palindrome.
-```
+<img width="1193" height="295" alt="image" src="https://github.com/user-attachments/assets/73d1963e-5bcf-4e61-b029-7ffa9d2f1bbf" />
+<img width="1206" height="292" alt="image" src="https://github.com/user-attachments/assets/2ca8c959-a669-4776-a040-fda69010fcc6" />
+
+
 ## Result
 Thus, the Python program to check whether a given number is a palindrome was successfully executed, and the output was verified.
 
