@@ -17,11 +17,9 @@ print("Sum:", f(num1, num2))
 ```
 
 ## Output
-```
-Enter the first integer: 10
-Enter the second integer: 25
-Sum: 35
-```
+<img width="1302" height="130" alt="image" src="https://github.com/user-attachments/assets/5f13b4f9-f959-4a5a-a9c5-45e8791a60b2" />
+<img width="1297" height="115" alt="image" src="https://github.com/user-attachments/assets/2607a60d-7c2f-4c6e-a4b1-c67e4c766af7" />
+
 ## Result
 The Python program to read two integers from the user, define a lambda function to compute their sum, and display the result was successfully executed, and the output was verified.
 
